@@ -25,6 +25,13 @@ VISITOR STATISTICS (Google Analytics)
   If you edit pages from an older copy of this folder, first download the current files
   from GitHub (Code > Download ZIP), or uploading the old pages will remove the tag.
 
+HOME PAGE INTRO ANIMATION
+  index.html opens with the I'M KIND sticker building itself, then fading into the page
+  (about 2.5 seconds). It plays once per visit; a tap, key press or scroll skips it, and
+  it is off for visitors whose device is set to reduce motion.
+  To remove it, delete the two blocks marked "INTRO ANIMATION" in index.html
+  (one near the end of the <head>, one at the top of the <body>).
+
 CNAME
   The file called CNAME tells GitHub the site's address is inkindwa.org.au. Keep it.
 
