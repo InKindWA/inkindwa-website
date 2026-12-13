@@ -17,6 +17,14 @@ FORMS
   The first time someone sends a form, FormSubmit emails admin@ asking you to confirm.
   Click the confirm link once. Until then, no messages are delivered.
 
+VISITOR STATISTICS (Google Analytics)
+  Every page has a Google Analytics tag (ID G-L6QZ26G8ZB) near the top of its <head>.
+  If you add a new page, copy that block into it.
+  See the numbers at analytics.google.com or in the Google Analytics phone app.
+  privacy.html tells visitors about it ("Cookies and website statistics").
+  If you edit pages from an older copy of this folder, first download the current files
+  from GitHub (Code > Download ZIP), or uploading the old pages will remove the tag.
+
 CNAME
   The file called CNAME tells GitHub the site's address is inkindwa.org.au. Keep it.
 
